@@ -1,0 +1,7 @@
+<h1>Shorten URL</h1>
+
+<%= form_with model: @short_api do |form|%>
+  <%= form.label :original_url %><br>
+  <%= form.text_field :original_url %><br><br>
+  <%= form.submit "Shorten Url" %>
+<% end %>

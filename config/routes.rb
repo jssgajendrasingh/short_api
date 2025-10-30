@@ -11,4 +11,8 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  resources :shortapis, only: [:new, :create, :show]
+  get '/short/:code', to: 'shortapis#short', as: :short
+  get '/original/:code', to: 'shortapis#original', as: :original
+
 end
